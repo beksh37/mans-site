@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Наурыз Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link" data-ru="Главная" data-kz="Басты бет">Главная</a>
+      <a href="about.html" class="nav-link" data-ru="О кафе" data-kz="Кафе туралы">О кафе</a>
+      <a href="menu.html" class="nav-link" data-ru="Меню" data-kz="Мәзір">Меню</a>
+      <a href="banquet.html" class="nav-link" data-ru="Банкеты" data-kz="Банкеттер">Банкеты</a>
+      <a href="gallery.html" class="nav-link" data-ru="Галерея" data-kz="Галерея">Галерея</a>
+      <a href="contacts.html" class="nav-link" data-ru="Контакты" data-kz="Байланыс">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book active" data-ru="Забронировать" data-kz="Брондау">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<div class="page-hero-small">
+  <div class="breadcrumb"><a href="index.html">Главная</a> › <span>Бронирование столика</span></div>
+  <h1 data-ru="Бронирование столика" data-kz="Үстел брондау">Бронирование столика</h1>
+  <p data-ru="Заполните форму и мы подтвердим бронь в течение 15 минут" data-kz="Форманы толтырыңыз, 15 минут ішінде броньды растаймыз">Заполните форму и мы подтвердим бронь в течение 15 минут</p>
+</div>
+
+<section class="booking-section">
+  <div class="booking-wrap">
+    <div class="booking-form-col">
+
+      <!-- Zone Selection -->
+      <div class="form-group">
+        <h3 data-ru="Выберите зал" data-kz="Зал таңдаңыз">Выберите зал</h3>
+        <div class="zone-selector" id="zoneSelector">
+          <div class="zone-card active" onclick="selectZone(this, 'main')" data-zone="main">
+            <span class="zone-name" data-ru="Общий зал" data-kz="Жалпы зал">Общий зал</span>
+            <span class="zone-info" data-ru="60 мест · 15 столов" data-kz="60 орын · 15 үстел">60 мест · 15 столов</span>
+          </div>
+          <div class="zone-card" onclick="selectZone(this, 'vip')" data-zone="vip">
+            <span class="zone-name" data-ru="VIP-зал" data-kz="VIP-зал">VIP-зал</span>
+            <span class="zone-info" data-ru="20 мест · 4 стола" data-kz="20 орын · 4 үстел">20 мест · 4 стола</span>
+          </div>
+          <div class="zone-card" onclick="selectZone(this, 'terrace')" data-zone="terrace">
+            <span class="zone-name" data-ru="Терраса" data-kz="Тераса">Терраса</span>
+            <span class="zone-info" data-ru="32 места · сезон" data-kz="32 орын · маусым">32 места · сезон</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booking Details -->
+      <div class="form-group">
+        <h3 data-ru="Детали бронирования" data-kz="Брондау мәліметтері">Детали бронирования</h3>
+        <div class="form-row">
+          <div class="form-field">
+            <label data-ru="Дата *" data-kz="Күні *">Дата *</label>
+            <input type="date" id="bookDate" class="form-input" required>
+          </div>
+          <div class="form-field">
+            <label data-ru="Время *" data-kz="Уақыты *">Время *</label>
+            <select id="bookTime" class="form-input" required>
+              <option value="">Выберите время</option>
+              <option>11:00</option><option>11:30</option><option>12:00</option>
+              <option>12:30</option><option>13:00</option><option>13:30</option>
+              <option>14:00</option><option>14:30</option><option>15:00</option>
+              <option>15:30</option><option>16:00</option><option>16:30</option>
+              <option>17:00</option><option>17:30</option><option>18:00</option>
+              <option>18:30</option><option>19:00</option><option>19:30</option>
+              <option>20:00</option><option>20:30</option><option>21:00</option>
+              <option>21:30</option><option>22:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label data-ru="Число гостей *" data-kz="Қонақтар саны *">Число гостей *</label>
+            <select id="bookGuests" class="form-input" required>
+              <option value="">Выберите</option>
+              <option>1 человек</option><option>2 человека</option><option>3 человека</option>
+              <option>4 человека</option><option>5 человек</option><option>6 человек</option>
+              <option>7 человек</option><option>8 человек</option><option>9 человек</option>
+              <option>10 человек</option><option>11–15 человек</option><option>16–20 человек</option>
+              <option>Больше 20</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label data-ru="Повод (опционально)" data-kz="Себеп (міндетті емес)">Повод (опционально)</label>
+            <select id="bookOccasion" class="form-input">
+              <option value="">Выберите</option>
+              <option>День рождения</option>
+              <option>Юбилей</option>
+              <option>Деловая встреча</option>
+              <option>Романтический ужин</option>
+              <option>Семейный обед</option>
+              <option>Другое</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="form-group">
+        <h3 data-ru="Контактные данные" data-kz="Байланыс деректері">Контактные данные</h3>
+        <div class="form-field">
+          <label data-ru="Имя *" data-kz="Аты *">Имя *</label>
+          <input type="text" id="bookName" class="form-input" placeholder="Ваше имя" required>
+        </div>
+        <div class="form-field">
+          <label data-ru="Телефон *" data-kz="Телефон *">Телефон *</label>
+          <input type="tel" id="bookPhone" class="form-input" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <div class="form-field">
+          <label data-ru="Email *" data-kz="Email *">Email *</label>
+          <input type="email" id="bookEmail" class="form-input" placeholder="your@email.com" required>
+        </div>
+        <div class="form-field">
+          <label data-ru="Комментарий или пожелания" data-kz="Пікір немесе тілектер">Комментарий или пожелания</label>
+          <textarea id="bookComment" class="form-input form-textarea" placeholder="Например: столик у окна, детский стульчик, торт..."></textarea>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="bookAgree" required>
+          <label for="bookAgree" data-ru="Согласен с обработкой персональных данных" data-kz="Жеке деректерді өңдеуге келісемін">Согласен с обработкой персональных данных</label>
+        </div>
+        <button class="btn-submit" onclick="submitBooking()" data-ru="Забронировать столик" data-kz="Үстел брондау">Забронировать столик</button>
+      </div>
+    </div>
+
+    <!-- Info Sidebar -->
+    <div class="booking-info-col">
+      <div class="info-card">
+        <h3 data-ru="Информация о заведении" data-kz="Мекеме туралы ақпарат">Информация о заведении</h3>
+        <div class="info-item"><span class="info-icon">📍</span><span>пр. Бухар Жырау, 49</span></div>
+        <div class="info-item"><span class="info-icon">🕐</span><span data-ru="Ежедневно 11:00–23:00" data-kz="Күн сайын 11:00–23:00">Ежедневно 11:00–23:00</span></div>
+        <div class="info-item"><span class="info-icon">📞</span><span>+7 (7212) 41-25-67</span></div>
+        <div class="info-item"><span class="info-icon">🅿️</span><span data-ru="12 мест у входа, бесплатно" data-kz="Кіреберіс жанында 12 орын, тегін">12 мест у входа, бесплатно</span></div>
+        <div class="info-notice">
+          ⚠️ <span data-ru="Бронь действительна 15 минут. Если вы опаздываете, позвоните администратору. Для банкетов от 15 человек требуется депозит 30%." data-kz="Брондау 15 минут жарамды. Кешіксеңіз, әкімшіге хабарлаңыз. 15-тен астам адамға банкет үшін 30% депозит қажет.">Бронь действительна 15 минут. Если вы опаздываете, позвоните администратору. Для банкетов от 15 человек требуется депозит 30%.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal" style="display:none">
+  <div class="modal-box success-modal">
+    <div class="success-icon">✓</div>
+    <h2 data-ru="Бронь получена!" data-kz="Бронь қабылданды!">Бронь получена!</h2>
+    <p id="successText"></p>
+    <button onclick="closeSuccessModal()" class="btn-submit" data-ru="Закрыть" data-kz="Жабу">Закрыть</button>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

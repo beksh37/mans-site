@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Наурыз Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link" data-ru="Главная" data-kz="Басты бет">Главная</a>
+      <a href="about.html" class="nav-link" data-ru="О кафе" data-kz="Кафе туралы">О кафе</a>
+      <a href="menu.html" class="nav-link active" data-ru="Меню" data-kz="Мәзір">Меню</a>
+      <a href="banquet.html" class="nav-link" data-ru="Банкеты" data-kz="Банкеттер">Банкеты</a>
+      <a href="gallery.html" class="nav-link" data-ru="Галерея" data-kz="Галерея">Галерея</a>
+      <a href="contacts.html" class="nav-link" data-ru="Контакты" data-kz="Байланыс">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book" data-ru="Забронировать" data-kz="Брондау">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<div class="page-hero-small">
+  <div class="breadcrumb"><a href="index.html">Главная</a> › <span data-ru="Меню" data-kz="Мәзір">Меню</span></div>
+  <h1 data-ru="Наше меню" data-kz="Біздің мәзір">Наше меню</h1>
+</div>
+
+<section class="menu-section">
+  <div class="category-filters" id="categoryFilters">
+    <!-- Populated by JS -->
+  </div>
+  <div class="menu-grid" id="menuGrid">
+    <!-- Populated by JS -->
+  </div>
+</section>
+
+<!-- DISH MODAL -->
+<div class="modal-overlay" id="dishModal" onclick="closeDishModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeDishModalBtn()">✕</button>
+    <div class="modal-img-wrap">
+      <div class="modal-img-placeholder" id="modalImg"></div>
+    </div>
+    <div class="modal-info">
+      <div class="modal-badges" id="modalBadges"></div>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-price-row">
+        <div class="modal-price" id="modalPrice"></div>
+        <a href="booking.html" class="btn-book-modal" data-ru="Заказать столик" data-kz="Үстел тапсырыс беру">Заказать столик</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

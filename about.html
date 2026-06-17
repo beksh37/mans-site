@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О кафе — Наурыз Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="about.html" class="nav-link active">О кафе</a>
+      <a href="menu.html" class="nav-link">Меню</a>
+      <a href="banquet.html" class="nav-link">Банкеты</a>
+      <a href="gallery.html" class="nav-link">Галерея</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<div class="page-hero-small">
+  <h1>О кафе «Наурыз»</h1>
+</div>
+
+<section class="about-section">
+  <div class="about-wrap">
+    <div class="about-text">
+      <h2>Семейное кафе в самом сердце Караганды</h2>
+      <p>Кафе «Наурыз» открылось в 2015 году с одной простой идеей — сохранить и передать вкус казахских кулинарных традиций. За эти годы мы стали любимым местом для семейных обедов, деловых встреч и торжеств.</p>
+      <p>Наша кухня сочетает традиционные казахские рецепты с современными кулинарными техниками. Все блюда готовятся из свежих местных продуктов. Шеф-повар Аскар Джаксыбеков — мастер национальной кухни с 20-летним опытом.</p>
+      <div class="about-stats">
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">лет работы</span></div>
+        <div class="stat"><span class="stat-num">112</span><span class="stat-label">блюд в меню</span></div>
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">гостей в месяц</span></div>
+        <div class="stat"><span class="stat-num">4.8★</span><span class="stat-label">рейтинг</span></div>
+      </div>
+    </div>
+    <div class="about-img-col">
+      <div class="about-img-placeholder">
+        <div class="about-img-inner">
+          <span>🏮</span>
+          <p>Наурыз Cafe</p>
+          <small>Karaganda, Kazakhstan</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-section">
+    <h2>Наша команда</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">👨‍🍳</div>
+        <h3>Аскар Джаксыбеков</h3>
+        <p>Шеф-повар · 20 лет опыта</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👩‍💼</div>
+        <h3>Айгерим Нурланова</h3>
+        <p>Управляющий · основатель</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👨‍🍳</div>
+        <h3>Данияр Сейткали</h3>
+        <p>Су-шеф · специалист по выпечке</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

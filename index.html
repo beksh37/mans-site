@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наурыз Cafe — Вкус казахских традиций</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link active" data-ru="Главная" data-kz="Басты бет">Главная</a>
+      <a href="about.html" class="nav-link" data-ru="О кафе" data-kz="Кафе туралы">О кафе</a>
+      <a href="menu.html" class="nav-link" data-ru="Меню" data-kz="Мәзір">Меню</a>
+      <a href="banquet.html" class="nav-link" data-ru="Банкеты" data-kz="Банкеттер">Банкеты</a>
+      <a href="gallery.html" class="nav-link" data-ru="Галерея" data-kz="Галерея">Галерея</a>
+      <a href="contacts.html" class="nav-link" data-ru="Контакты" data-kz="Байланыс">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book" data-ru="Забронировать" data-kz="Брондау">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <h1 data-ru="Вкус казахских традиций" data-kz="Қазақ дәстүрлерінің дәмі">Вкус казахских традиций</h1>
+    <p data-ru="Семейное кафе с национальной и европейской кухней в самом сердце Караганды" data-kz="Қарағандының жүрегінде ұлттық және еуропалық тағамдары бар отбасылық кафе">Семейное кафе с национальной и европейской кухней в самом сердце Караганды</p>
+    <a href="booking.html" class="btn-hero" data-ru="Забронировать столик" data-kz="Үстел брондау">Забронировать столик</a>
+  </div>
+  <div class="hero-dots">
+    <span class="dot active" onclick="setSlide(0)"></span>
+    <span class="dot" onclick="setSlide(1)"></span>
+    <span class="dot" onclick="setSlide(2)"></span>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-card">
+    <div class="feat-icon">🍽️</div>
+    <h3 data-ru="112 блюд в меню" data-kz="Мәзірде 112 тағам">112 блюд в меню</h3>
+    <p data-ru="Бешбармак, манты, куырдак и любимые европейские блюда" data-kz="Бешбармақ, манты, қуырдақ және сүйікті еуропалық тағамдар">Бешбармак, манты, куырдак и любимые европейские блюда</p>
+  </div>
+  <div class="feature-card">
+    <div class="feat-icon">🎉</div>
+    <h3 data-ru="Банкеты и торжества" data-kz="Банкеттер мен мерекелер">Банкеты и торжества</h3>
+    <p data-ru="VIP-зал на 20 мест для семейных праздников и встреч" data-kz="Отбасылық мерекелер үшін 20 орынды VIP-зал">VIP-зал на 20 мест для семейных праздников и встреч</p>
+  </div>
+  <div class="feature-card">
+    <div class="feat-icon">🌿</div>
+    <h3 data-ru="Летняя терраса" data-kz="Жазғы тераса">Летняя терраса</h3>
+    <p data-ru="30 уютных мест на свежем воздухе с 12 мест прямо у входа" data-kz="Кіреберіс жанында 12 орынмен 30 орын таза ауада">30 уютных мест на свежем воздухе с 12 мест прямо у входа</p>
+  </div>
+  <div class="feature-card">
+    <div class="feat-icon">🅿️</div>
+    <h3 data-ru="Своя парковка" data-kz="Өз тұрағы">Своя парковка</h3>
+    <p data-ru="12 мест у входа, бесплатно для гостей кафе" data-kz="Кафе қонақтары үшін тегін, кіреберіс жанында 12 орын">12 мест у входа, бесплатно для гостей кафе</p>
+  </div>
+</section>
+
+<!-- POPULAR DISHES -->
+<section class="popular">
+  <div class="section-header">
+    <h2 data-ru="Популярные блюда" data-kz="Танымал тағамдар">Популярные блюда</h2>
+    <p data-ru="Выбор наших гостей за последний месяц" data-kz="Соңғы айдағы қонақтарымыздың таңдауы">Выбор наших гостей за последний месяц</p>
+  </div>
+  <div class="dishes-grid" id="popularDishes">
+    <!-- populated by JS -->
+  </div>
+  <div class="center-btn">
+    <a href="menu.html" class="btn-outline" data-ru="Посмотреть всё меню" data-kz="Барлық мәзірді қарау">Посмотреть всё меню</a>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="cta-content">
+    <h2 data-ru="Забронируйте столик прямо сейчас" data-kz="Қазір үстел брондаңыз">Забронируйте столик прямо сейчас</h2>
+    <p data-ru="Подтвердим бронь в течение 15 минут" data-kz="15 минут ішінде броньды растаймыз">Подтвердим бронь в течение 15 минут</p>
+    <a href="booking.html" class="btn-hero" data-ru="Забронировать" data-kz="Брондау">Забронировать</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

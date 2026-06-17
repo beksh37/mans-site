@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Наурыз Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link" data-ru="Главная" data-kz="Басты бет">Главная</a>
+      <a href="about.html" class="nav-link" data-ru="О кафе" data-kz="Кафе туралы">О кафе</a>
+      <a href="menu.html" class="nav-link" data-ru="Меню" data-kz="Мәзір">Меню</a>
+      <a href="banquet.html" class="nav-link" data-ru="Банкеты" data-kz="Банкеттер">Банкеты</a>
+      <a href="gallery.html" class="nav-link" data-ru="Галерея" data-kz="Галерея">Галерея</a>
+      <a href="contacts.html" class="nav-link active" data-ru="Контакты" data-kz="Байланыс">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book" data-ru="Забронировать" data-kz="Брондау">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<div class="page-hero-small">
+  <h1 data-ru="Контакты" data-kz="Байланыс">Контакты</h1>
+</div>
+
+<section class="contacts-section">
+  <div class="contacts-wrap">
+    <div class="contacts-info-col">
+      <h2 data-ru="Свяжитесь с нами" data-kz="Бізбен байланысыңыз">Свяжитесь с нами</h2>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-label" data-ru="АДРЕС" data-kz="МЕКЕНЖАЙ">АДРЕС</div>
+          <div class="contact-value">пр. Бухар Жырау, 49</div>
+          <div class="contact-sub">Karaganda, 100000, Казахстан</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-label" data-ru="ТЕЛЕФОН" data-kz="ТЕЛЕФОН">ТЕЛЕФОН</div>
+          <div class="contact-value"><a href="tel:+77212412567">+7 (7212) 41-25-67</a></div>
+          <div class="contact-sub"><a href="tel:+77015556789">+7 (701) 555-67-89</a> (WhatsApp)</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="contact-label">EMAIL</div>
+          <div class="contact-value"><a href="mailto:info@naurys-cafe.kz">info@naurys-cafe.kz</a></div>
+          <div class="contact-sub"><a href="mailto:banket@naurys-cafe.kz">banket@naurys-cafe.kz</a> — Банкеты</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div class="contact-label" data-ru="ЧАСЫ РАБОТЫ" data-kz="ЖҰМЫС УАҚЫТЫ">ЧАСЫ РАБОТЫ</div>
+          <div class="contact-value" data-ru="Ежедневно 11:00–23:00" data-kz="Күн сайын 11:00–23:00">Ежедневно 11:00–23:00</div>
+          <div class="contact-sub" data-ru="Кухня работает до 22:30" data-kz="Ас үй 22:30-ға дейін жұмыс істейді">Кухня работает до 22:30</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🅿️</div>
+        <div>
+          <div class="contact-label" data-ru="ПАРКОВКА" data-kz="ТҰРАҚ">ПАРКОВКА</div>
+          <div class="contact-value" data-ru="12 мест, бесплатно" data-kz="12 орын, тегін">12 мест, бесплатно</div>
+          <div class="contact-sub" data-ru="Для гостей кафе" data-kz="Кафе қонақтары үшін">Для гостей кафе</div>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a href="#" class="social-btn" title="Instagram">Ig</a>
+        <a href="#" class="social-btn" title="Facebook">Fb</a>
+        <a href="#" class="social-btn" title="Telegram">Tg</a>
+        <a href="#" class="social-btn" title="WhatsApp">Wa</a>
+        <a href="#" class="social-btn" title="2GIS">2г</a>
+      </div>
+    </div>
+
+    <div class="contacts-map-col">
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2499.0!2d73.0967!3d49.8047!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDnCsDQ4JzE3LjIiTiA3M8KwMDUnNDguMiJF!5e0!3m2!1sru!2skz!4v1620000000000!5m2!1sru!2skz"
+          width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="map-pin-label">📍 Кафе «Наурыз»<br><small>пр. Бухар Жырау, 49</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Банкеты — Наурыз Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="topbar">
+  <span>📞 +7 (7212) 41-25-67</span>
+  <span>📍 пр. Бухар Жырау, 49, Караганда</span>
+  <span>🕐 11:00–23:00</span>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('ru')">Рус</button>
+    <button class="lang-btn" onclick="setLang('kz')">Каз</button>
+  </div>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Наурыз<span>★</span>Cafe</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="about.html" class="nav-link">О кафе</a>
+      <a href="menu.html" class="nav-link">Меню</a>
+      <a href="banquet.html" class="nav-link active">Банкеты</a>
+      <a href="gallery.html" class="nav-link">Галерея</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <a href="booking.html" class="btn-book">Забронировать</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<div class="page-hero-small">
+  <h1>Банкеты и торжества</h1>
+  <p>Организуем незабываемые праздники для вас и ваших близких</p>
+</div>
+
+<section class="banquet-section">
+  <div class="banquet-halls">
+    <h2>Наши залы</h2>
+    <div class="halls-grid">
+      <div class="hall-card">
+        <div class="hall-icon">🏛️</div>
+        <h3>Общий зал</h3>
+        <div class="hall-capacity">до 60 человек</div>
+        <p>Просторный зал с уютной атмосферой. Подходит для семейных торжеств, корпоративов и дней рождения.</p>
+        <ul class="hall-features">
+          <li>✓ Проектор и экран</li>
+          <li>✓ Музыкальное оборудование</li>
+          <li>✓ Кондиционер</li>
+          <li>✓ Декор по вашему выбору</li>
+        </ul>
+        <a href="booking.html" class="btn-outline">Забронировать</a>
+      </div>
+      <div class="hall-card featured">
+        <div class="hall-badge">Популярный</div>
+        <div class="hall-icon">👑</div>
+        <h3>VIP-зал</h3>
+        <div class="hall-capacity">до 20 человек</div>
+        <p>Эксклюзивный зал с отдельным входом. Идеально для деловых встреч, интимных торжеств и особых случаев.</p>
+        <ul class="hall-features">
+          <li>✓ Отдельный вход</li>
+          <li>✓ Персональный официант</li>
+          <li>✓ Премиум посуда</li>
+          <li>✓ Разнообразная сервировка</li>
+        </ul>
+        <a href="booking.html" class="btn-submit">Забронировать</a>
+      </div>
+      <div class="hall-card">
+        <div class="hall-icon">🌿</div>
+        <h3>Летняя терраса</h3>
+        <div class="hall-capacity">до 32 человек · сезонно</div>
+        <p>Открытая терраса на свежем воздухе. Работает с мая по сентябрь. Уютная атмосфера под открытым небом.</p>
+        <ul class="hall-features">
+          <li>✓ Свежий воздух</li>
+          <li>✓ Навес от дождя</li>
+          <li>✓ Уличное освещение</li>
+          <li>✓ Живые растения</li>
+        </ul>
+        <a href="booking.html" class="btn-outline">Забронировать</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="banquet-packages">
+    <h2>Банкетные пакеты</h2>
+    <div class="packages-grid">
+      <div class="package-card">
+        <h3>Базовый</h3>
+        <div class="package-price">от 2 500 ₸ / чел.</div>
+        <ul>
+          <li>Горячие блюда</li>
+          <li>Салаты (3 вида)</li>
+          <li>Закуски</li>
+          <li>Безалкогольные напитки</li>
+          <li>Хлеб и лепёшки</li>
+        </ul>
+        <a href="contacts.html" class="btn-outline">Запросить</a>
+      </div>
+      <div class="package-card featured">
+        <div class="package-badge">Хит</div>
+        <h3>Стандарт</h3>
+        <div class="package-price">от 4 500 ₸ / чел.</div>
+        <ul>
+          <li>Горячие блюда (2 вида)</li>
+          <li>Салаты (5 видов)</li>
+          <li>Закуски и нарезки</li>
+          <li>Напитки (включая чай/кофе)</li>
+          <li>Десерт</li>
+          <li>Торт на заказ</li>
+        </ul>
+        <a href="contacts.html" class="btn-submit">Запросить</a>
+      </div>
+      <div class="package-card">
+        <h3>Премиум</h3>
+        <div class="package-price">от 7 000 ₸ / чел.</div>
+        <ul>
+          <li>Горячие блюда (3+ вида)</li>
+          <li>Салаты и закуски без ограничений</li>
+          <li>Бешбармак торжественный</li>
+          <li>Все напитки включены</li>
+          <li>Декор зала</li>
+          <li>Ведущий (по согласованию)</li>
+        </ul>
+        <a href="contacts.html" class="btn-outline">Запросить</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Наурыз<span>★</span>Cafe</div>
+    <div class="footer-info">
+      <p>© 2025 Кафе «Наурыз». Все права защищены.</p>
+      <p>Karaganda, Kazakhstan · naurys-cafe.kz</p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
